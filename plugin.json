@@ -1,0 +1,27 @@
+{
+    "name": "contensio/plugin-glossary",
+    "label": "Glossary",
+    "description": "A-Z glossary of terms with definitions. Multi-language support. Auto-link terms in post content.",
+    "author": "Contensio",
+    "author_url": "https://contensio.com",
+    "version": "1.0.0",
+    "provider": "Contensio\\Glossary\\GlossaryServiceProvider",
+    "autoload": {
+        "psr-4": {
+            "Contensio\\Glossary\\": "src/"
+        }
+    },
+    "requires": {
+        "cms": "^2.0"
+    },
+    "menu": [
+        {
+            "placement": "content",
+            "label": "Glossary",
+            "icon": "bi-journal-text",
+            "route": "contensio-glossary.admin.index",
+            "permission": "plugins.configure"
+        }
+    ],
+    "removable": true
+}
